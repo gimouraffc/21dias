@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Surpresa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Página 1 -->
+    <div id="pagina1" class="pagina ativa center">
+        <h1 class="glow-text" onclick="trocarPagina(2)">
+            Clique aqui e tenha uma surpresa
+        </h1>
+    </div>
+
+    <!-- Página 2 -->
+    <div id="pagina2" class="pagina center">
+        <img src="img/eu.jfif" height="50%%" width="30%%">
+
+        <p class="text">Brincadeira, agora é sério</p>
+
+        <button class="btn" onclick="trocarPagina(3)">
+            Clique aqui
+        </button>
+    </div>
+
+    <!-- Página 3 -->
+    <div id="pagina3" class="pagina center">
+        <h1 class="glow-text big">
+            FALTAM 21 DIAS
+        </h1>
+    </div>
+
+    <script>
+        function trocarPagina(numero) {
+            document.querySelectorAll('.pagina').forEach(p => {
+                p.classList.remove('ativa');
+            });
+
+            document.getElementById('pagina' + numero).classList.add('ativa');
+        }
+    </script>
+
+</body>
+</html>
